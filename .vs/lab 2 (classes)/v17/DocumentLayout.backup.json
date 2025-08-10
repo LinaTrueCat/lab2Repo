@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\doctor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|solutionrelative:lab 2 (classes)\\doctor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\dateClass.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|solutionrelative:lab 2 (classes)\\dateClass.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\doctor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|solutionrelative:lab 2 (classes)\\doctor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\dateClass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|solutionrelative:lab 2 (classes)\\dateClass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\patientClass.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|solutionrelative:lab 2 (classes)\\patientClass.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\patientClass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|solutionrelative:lab 2 (classes)\\patientClass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C02ABD8-1FFF-4EDF-A56A-5F77BC863ED9}|lab 2 (classes)\\lab 2 (classes).vcxproj|solutionrelative:lab 2 (classes)\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dateClass.cpp",
+              "DocumentMoniker": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\dateClass.cpp",
+              "RelativeDocumentMoniker": "lab 2 (classes)\\dateClass.cpp",
+              "ToolTip": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\dateClass.cpp",
+              "RelativeToolTip": "lab 2 (classes)\\dateClass.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T21:26:00.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "doctor.h",
+              "DocumentMoniker": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\doctor.h",
+              "RelativeDocumentMoniker": "lab 2 (classes)\\doctor.h",
+              "ToolTip": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\doctor.h",
+              "RelativeToolTip": "lab 2 (classes)\\doctor.h",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-25T08:57:31.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dateClass.h",
+              "DocumentMoniker": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\dateClass.h",
+              "RelativeDocumentMoniker": "lab 2 (classes)\\dateClass.h",
+              "ToolTip": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\dateClass.h",
+              "RelativeToolTip": "lab 2 (classes)\\dateClass.h",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-25T21:27:19.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "doctor.cpp",
+              "DocumentMoniker": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\doctor.cpp",
+              "RelativeDocumentMoniker": "lab 2 (classes)\\doctor.cpp",
+              "ToolTip": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\doctor.cpp",
+              "RelativeToolTip": "lab 2 (classes)\\doctor.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T08:57:16.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "patientClass.h",
+              "DocumentMoniker": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\patientClass.h",
+              "RelativeDocumentMoniker": "lab 2 (classes)\\patientClass.h",
+              "ToolTip": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\patientClass.h",
+              "RelativeToolTip": "lab 2 (classes)\\patientClass.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-25T19:18:31.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "patientClass.cpp",
+              "DocumentMoniker": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\patientClass.cpp",
+              "RelativeDocumentMoniker": "lab 2 (classes)\\patientClass.cpp",
+              "ToolTip": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\patientClass.cpp",
+              "RelativeToolTip": "lab 2 (classes)\\patientClass.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T19:19:07.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\main.cpp",
+              "RelativeDocumentMoniker": "lab 2 (classes)\\main.cpp",
+              "ToolTip": "C:\\Users\\16\\programing\\c\u002B\u002B\\lab 2 (classes)\\lab 2 (classes)\\main.cpp",
+              "RelativeToolTip": "lab 2 (classes)\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-24T22:29:14.77Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
